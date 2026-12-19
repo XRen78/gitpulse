@@ -1,0 +1,16 @@
+[package]
+name = "gitpulse"
+version = "0.1.0"
+edition = "2021"
+description = "Zero-dependency Rust CLI for instant Git repository analytics (contributors, weekday heatmap, file churn hotspots) and Conventional Commits Markdown changelog generation."
+license = "MIT"
+keywords = ["git", "analytics", "changelog", "conventional-commits", "cli"]
+categories = ["command-line-utilities", "development-tools"]
+
+[[bin]]
+name = "gitpulse"
+path = "src/main.rs"
+
+[lib]
+name = "gitpulse"
+path = "src/lib.rs"
